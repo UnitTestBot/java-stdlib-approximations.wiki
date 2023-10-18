@@ -4,14 +4,14 @@
 
 | Класс  | Запрошен | В работе | Реализовано | Тесты | Отдано |
 | ------ | -------- | -------- | ----------- | ----- | ------ |
-| [AutoCloseable    ](#jl-AC  )<a id="jl-AC  "></a>           |          |           | частично |          | + |
-| [Integer          ](#jl-I   )<a id="jl-I   "></a>           | частично |           | частично |          | + |
-| [Object           ](#jl-O   )<a id="jl-O   "></a>           |          |           | частично |          | + |
-| [SecurityManager  ](#jl-SM  )<a id="jl-SM  "></a>           |          | +         | частично |          | + |
-| [StringBuffer     ](#jl-SB  )<a id="jl-SB  "></a>           |          | коррекция | +        | +        | + |
-| [StringBuilder    ](#jl-SB1 )<a id="jl-SB1 "></a>           |          |           | +        |          | + |
-| [System           ](#jl-S   )<a id="jl-S   "></a>           | частично | +         |          |          |   |
-| [Throwable        ](#jl-T   )<a id="jl-T   "></a>           |          |           | частично |          | + |
+| [AutoCloseable    ](#jl-AC)<a   id="jl-AC"></a>           |          |           | частично |          | + |
+| [Integer          ](#jl-I)<a    id="jl-I"></a>           | частично |           | частично |          | + |
+| [Object           ](#jl-O)<a    id="jl-O"></a>           |          |           | частично |          | + |
+| [SecurityManager  ](#jl-SM)<a   id="jl-SM"></a>           |          | +         | частично |          | + |
+| [StringBuffer     ](#jl-SB)<a   id="jl-SB"></a>           |          | коррекция | +        | +        | + |
+| [StringBuilder    ](#jl-SB1)<a  id="jl-SB1"></a>           |          |           | +        |          | + |
+| [System           ](#jl-S)<a    id="jl-S"></a>           | частично | +         |          |          |   |
+| [Throwable        ](#jl-T)<a    id="jl-T"></a>           |          |           | частично |          | + |
 
 ### Пакет java.util.*
 
