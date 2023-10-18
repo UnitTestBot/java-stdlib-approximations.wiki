@@ -4,14 +4,14 @@
 
 | Класс  | Запрошен | В работе | Реализовано | Тесты | Отдано |
 | ------ | -------- | -------- | ----------- | ----- | ------ |
-| [AutoCloseable](#java.lang.AutoCloseable)          |          |           | частично |          | + |
-| [Integer](#java.lang.Integer)                      | частично |           | частично |          | + |
-| [Object](#java.lang.Object)                        |          |           | частично |          | + |
-| [SecurityManager](#java.lang.SecurityManager)      |          | +         | частично |          | + |
-| [StringBuffer](#java.lang.StringBuffer)            |          | коррекция | +        | +        | + |
-| [StringBuilder](#java.lang.StringBuilder)          |          |           | +        |          | + |
-| [System](#java.lang.System)                        | частично | +         |          |          |   |
-| [Throwable](#java.lang.Throwable)                  |          |           | частично |          | + |
+| [AutoCloseable](#java_lang_AutoCloseable)          |          |           | частично |          | + |
+| [Integer](#java_lang_Integer)                      | частично |           | частично |          | + |
+| [Object](#java_lang_Object)                        |          |           | частично |          | + |
+| [SecurityManager](#java_lang_SecurityManager)      |          | +         | частично |          | + |
+| [StringBuffer](#java_lang_StringBuffer)            |          | коррекция | +        | +        | + |
+| [StringBuilder](#java_lang_StringBuilder)          |          |           | +        |          | + |
+| [System](#java_lang_System)                        | частично | +         |          |          |   |
+| [Throwable](#java_lang_Throwable)                  |          |           | частично |          | + |
 
 ### Пакет java.util.*
 
@@ -71,5 +71,5 @@
 
 | Класс  | Запрошен | В работе | Реализовано | Тесты | Отдано |
 | ------ | -------- | -------- | ----------- | ----- | ------ |
-| [CRC32](#java.util.zip.CRC32)                      |          | +         | частично |          |   |
+| [CRC32](#java_util_zip_CRC32)                      |          | +         | частично |          |   |
 
