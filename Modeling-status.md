@@ -4,72 +4,72 @@
 
 | Класс  | Запрошен | В работе | Реализовано | Тесты | Отдано |
 | ------ | -------- | -------- | ----------- | ----- | ------ |
-| [AutoCloseable](#java_lang_AutoCloseable)          |          |           | частично |          | + |
-| [Integer](#java_lang_Integer)                      | частично |           | частично |          | + |
-| [Object](#java_lang_Object)                        |          |           | частично |          | + |
-| [SecurityManager](#java_lang_SecurityManager)      |          | +         | частично |          | + |
-| [StringBuffer](#java_lang_StringBuffer)            |          | коррекция | +        | +        | + |
-| [StringBuilder](#java_lang_StringBuilder)          |          |           | +        |          | + |
-| [System](#java_lang_System)                        | частично | +         |          |          |   |
-| [Throwable](#java_lang_Throwable)                  |          |           | частично |          | + |
+| [AutoCloseable    ](#jl-AC  )<a id="jl-AC  "></a>           |          |           | частично |          | + |
+| [Integer          ](#jl-I   )<a id="jl-I   "></a>           | частично |           | частично |          | + |
+| [Object           ](#jl-O   )<a id="jl-O   "></a>           |          |           | частично |          | + |
+| [SecurityManager  ](#jl-SM  )<a id="jl-SM  "></a>           |          | +         | частично |          | + |
+| [StringBuffer     ](#jl-SB  )<a id="jl-SB  "></a>           |          | коррекция | +        | +        | + |
+| [StringBuilder    ](#jl-SB1 )<a id="jl-SB1 "></a>           |          |           | +        |          | + |
+| [System           ](#jl-S   )<a id="jl-S   "></a>           | частично | +         |          |          |   |
+| [Throwable        ](#jl-T   )<a id="jl-T   "></a>           |          |           | частично |          | + |
 
 ### Пакет java.util.*
 
 | Класс  | Запрошен | В работе | Реализовано | Тесты | Отдано |
 | ------ | -------- | -------- | ----------- | ----- | ------ |
-| [ArrayList](#java.util.ArrayList)                  |          |           | +        | частично | + |
-|  ArrayList.ListIterator                            |          |           | +        |          | + |
-|  ArrayList.Spliterator                             |          |           | +        | +        | + |
-|  ArrayList.SubList                                 |          |           | +        |          | + |
-|  ArrayList.SubList.ListIterator                    |          |           | +        |          | + |
-|  ArrayList.SubList.Spliterator                     |          |           | +        |          | + |
-| [HashMap](#java.util.HashMap)                      |          | коррекция | +        |          |   |
-|  HashMap.Entry                                     |          | коррекция | +        |          |   |
-|  HashMap.EntryIterator                             |          | коррекция | +        |          |   |
-|  HashMap.EntrySet                                  |          | коррекция | +        |          |   |
-|  HashMap.EntrySpliterator                          |          |           |          |          |   |
-|  HashMap.KeyIterator                               |          | коррекция | +        |          |   |
-|  HashMap.KeySet                                    |          |           |          |          |   |
-|  HashMap.KeySpliterator                            |          |           |          |          |   |
-|  HashMap.ValueIterator                             |          | коррекция | +        |          |   |
-|  HashMap.Values                                    |          | коррекция | +        |          |   |
-|  HashMap.ValueSpliterator                          |          |           |          |          |   |
-|  HashMap.ValueSpliterator                          |          | коррекция | +        |          |   |
-| [HashSet](#java.util.HashSet)                      |          |           | +        |          | + |
-|  HashSet.Iterator                                  |          |           | +        |          | + |
-|  HashSet.Spliterator                               |          |           | +        |          | + | 
-| [LinkedHashSet](#java.util.LinkedHashSet)          |          | ревью     | +        |          |   |
-|  LinkedHashSet.Iterator                            |          | ревью     | +        |          |   |
-|  LinkedHashSet.Spliterator                         |          | ревью     | +        |          |   |
-| [LinkedList](#java.util.LinkedList)                |          |           | +        |          | + |
-|  LinkedList.Iterator                               |          | +         | частично |          |   |
-|  LinkedList.Spliterator                            |          | +         | частично |          |   |
-|  LinkedList.SubList                                |          | +         |          |          |   |
-|  LinkedList.SubList.Iterator                       |          | +         |          |          |   |
-|  LinkedList.SubList.Spliterator                    |          | +         |          |          |   |
-| [List](#java.util.List)                            |          |           | +        |          | + |
-| [Optional](#java.util.Optional)                    |          |           | +        |          | + |
-| [OptionalDouble](#java.util.OptionalDouble)        |          |           | +        | частично | + |
-| [OptionalInt](#java.util.OptionalInt)              |          |           | +        |          | + |
-| [OptionalLong](#java.util.OptionalLong)            |          |           | +        |          | + |
-| [Random](#java.util.Random)                        |          |           | +        |          | + |
+| [ArrayList](#ju-AL)<a id="ju-AL"></a>                       |          |           | +        | частично | + |
+|  ArrayList.ListIterator                                     |          |           | +        |          | + |
+|  ArrayList.Spliterator                                      |          |           | +        | +        | + |
+|  ArrayList.SubList                                          |          |           | +        |          | + |
+|  ArrayList.SubList.ListIterator                             |          |           | +        |          | + |
+|  ArrayList.SubList.Spliterator                              |          |           | +        |          | + |
+| [HashMap](#ju-HM)<a id="ju-HM"></a>                         |          | коррекция | +        |          |   |
+|  HashMap.Entry                                              |          | коррекция | +        |          |   |
+|  HashMap.EntryIterator                                      |          | коррекция | +        |          |   |
+|  HashMap.EntrySet                                           |          | коррекция | +        |          |   |
+|  HashMap.EntrySpliterator                                   |          |           |          |          |   |
+|  HashMap.KeyIterator                                        |          | коррекция | +        |          |   |
+|  HashMap.KeySet                                             |          |           |          |          |   |
+|  HashMap.KeySpliterator                                     |          |           |          |          |   |
+|  HashMap.ValueIterator                                      |          | коррекция | +        |          |   |
+|  HashMap.Values                                             |          | коррекция | +        |          |   |
+|  HashMap.ValueSpliterator                                   |          |           |          |          |   |
+|  HashMap.ValueSpliterator                                   |          | коррекция | +        |          |   |
+| [HashSet](#ju-HS)<a id="ju-HS"></a>                         |          |           | +        |          | + |
+|  HashSet.Iterator                                           |          |           | +        |          | + |
+|  HashSet.Spliterator                                        |          |           | +        |          | + | 
+| [LinkedHashSet](#ju-LHS)<a id="ju-LHS"></a>                 |          | ревью     | +        |          |   |
+|  LinkedHashSet.Iterator                                     |          | ревью     | +        |          |   |
+|  LinkedHashSet.Spliterator                                  |          | ревью     | +        |          |   |
+| [LinkedList](#ju-LL)<a id="ju-LL"></a>                      |          |           | +        |          | + |
+|  LinkedList.Iterator                                        |          | +         | частично |          |   |
+|  LinkedList.Spliterator                                     |          | +         | частично |          |   |
+|  LinkedList.SubList                                         |          | +         |          |          |   |
+|  LinkedList.SubList.Iterator                                |          | +         |          |          |   |
+|  LinkedList.SubList.Spliterator                             |          | +         |          |          |   |
+| [List](#ju-L)<a id="ju-L"></a>                              |          |           | +        |          | + |
+| [Optional](#ju-O)<a id="ju-O"></a>                          |          |           | +        |          | + |
+| [OptionalDouble](#ju-OD)<a id="ju-OD"></a>                  |          |           | +        | частично | + |
+| [OptionalInt](#ju-OI)<a id="ju-OI"></a>                     |          |           | +        |          | + |
+| [OptionalLong](#ju-OL)<a id="ju-OL"></a>                    |          |           | +        |          | + |
+| [Random](#ju-R)<a id="ju-R"></a>                            |          |           | +        |          | + |
 
 ### Пакет java.util.stream.*
 
 | Класс  | Запрошен | В работе | Реализовано | Тесты | Отдано |
 | ------ | -------- | -------- | ----------- | ----- | ------ |
-| [DoubleStream](#java.util.stream.DoubleStream)     |          | ревью     | +        |          |   |
-|  DoubleStream.Iterator                             |          | ревью     | +        |          |   |
-| [IntStream](#java.util.stream.IntStream)           |          | ревью     | +        |          |   |
-|  IntStream.Iterator                                |          | ревью     | +        |          |   |
-| [LongStream](#java.util.stream.LongStream)         |          | ревью     | +        |          |   |
-|  LongStream.Iterator                               |          | ревью     | +        |          |   |
-| [Stream](#java.util.stream.Stream)                 |          | тесты     | +        |          |   |
-|  Stream.Iterator                                   |          | тесты     | +        |          |   |
+| [DoubleStream](#jus-DS)<a id="jus-DS"></a>                  |          | ревью     | +        |          |   |
+|  DoubleStream.Iterator                                      |          | ревью     | +        |          |   |
+| [IntStream](#jus-IS)<a id="jus-IS"></a>                     |          | ревью     | +        |          |   |
+|  IntStream.Iterator                                         |          | ревью     | +        |          |   |
+| [LongStream](#jus-LS)<a id="jus-LS"></a>                    |          | ревью     | +        |          |   |
+|  LongStream.Iterator                                        |          | ревью     | +        |          |   |
+| [Stream](#jus-S)<a id="jus-S"></a>                          |          | тесты     | +        |          |   |
+|  Stream.Iterator                                            |          | тесты     | +        |          |   |
 
 ### Пакет java.util.zip.*
 
 | Класс  | Запрошен | В работе | Реализовано | Тесты | Отдано |
 | ------ | -------- | -------- | ----------- | ----- | ------ |
-| [CRC32](#java-util-zip-CRC32)<a id="java-util-zip-CRC32"></a>                      |          | +         | частично |          |   |
+| [CRC32](#juz-CRC32)<a id="juz-CRC32"></a>                   |          | +         | частично |          |   |
 
