@@ -58,14 +58,18 @@
 
 | Класс  | Запрошен | В работе | Реализовано | Тесты | Отдано |
 | ------ | -------- | -------- | ----------- | ----- | ------ |
-| [DoubleStream](#jus-DS)<a id="jus-DS"></a>                  |          | ревью     | +        |          |   |
-|  DoubleStream.Iterator                                      |          | ревью     | +        |          |   |
-| [IntStream](#jus-IS)<a id="jus-IS"></a>                     |          | ревью     | +        |          |   |
-|  IntStream.Iterator                                         |          | ревью     | +        |          |   |
-| [LongStream](#jus-LS)<a id="jus-LS"></a>                    |          | ревью     | +        |          |   |
-|  LongStream.Iterator                                        |          | ревью     | +        |          |   |
+| [DoubleStream](#jus-DS)<a id="jus-DS"></a>                  |          | тесты     | +        |          |   |
+|  DoubleStream.Iterator                                      |          | тесты     | +        |          |   |
+|  DoubleStream.Spliterator                                   |          |           |          |          |   |
+| [IntStream](#jus-IS)<a id="jus-IS"></a>                     |          | тесты     | +        |          |   |
+|  IntStream.Iterator                                         |          | тесты     | +        |          |   |
+|  IntStream.Spliterator                                      |          |           |          |          |   |
+| [LongStream](#jus-LS)<a id="jus-LS"></a>                    |          | тесты     | +        |          |   |
+|  LongStream.Iterator                                        |          | тесты     | +        |          |   |
+|  LongStream.Spliterator                                     |          |           |          |          |   |
 | [Stream](#jus-S)<a id="jus-S"></a>                          |          | тесты     | +        |          |   |
 |  Stream.Iterator                                            |          | тесты     | +        |          |   |
+|  Stream.Spliterator                                         |          |           |          |          |   |
 
 ### Пакет java.util.zip.*
 
