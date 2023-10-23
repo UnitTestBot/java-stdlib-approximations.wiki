@@ -35,7 +35,7 @@
 |  HashMap.Values                                             |          | коррекция | +        |          |   |
 |  HashMap.ValueSpliterator                                   |          |           |          |          |   |
 |  HashMap.ValueSpliterator                                   |          | коррекция | +        |          |   |
-| [HashSet](#ju-HS)<a id="ju-HS"></a>                         |          |           | +        |          | + |
+| [HashSet](#ju-HS)<a id="ju-HS"></a>                         |          |           | +        | частично | + |
 |  HashSet.Iterator                                           |          |           | +        |          | + |
 |  HashSet.Spliterator                                        |          |           | +        |          | + | 
 | [LinkedHashSet](#ju-LHS)<a id="ju-LHS"></a>                 |          | ревью     | +        |          |   |
