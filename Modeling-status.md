@@ -17,7 +17,7 @@
 
 | Класс  | Запрошен | В работе | Реализовано | Тесты | Отдано |
 | ------ | -------- | -------- | ----------- | ----- | ------ |
-| [ArrayList](#ju-AL)<a id="ju-AL"></a>                       |          |           | +        | частично | + |
+| [ArrayList](#ju-AL)<a id="ju-AL"></a>                       |          | коррекция | +        | частично | + |
 |  ArrayList.ListIterator                                     |          |           | +        |          | + |
 |  ArrayList.Spliterator                                      |          |           | +        | +        | + |
 |  ArrayList.SubList                                          |          |           | +        |          | + |
@@ -41,7 +41,7 @@
 | [LinkedHashSet](#ju-LHS)<a id="ju-LHS"></a>                 |          |           | т. корр. |          |   |
 |  LinkedHashSet.Iterator                                     |          |           | т. корр. |          |   |
 |  LinkedHashSet.Spliterator                                  |          |           | +        |          |   |
-| [LinkedList](#ju-LL)<a id="ju-LL"></a>                      |          |           | +        |          | + |
+| [LinkedList](#ju-LL)<a id="ju-LL"></a>                      |          | коррекция | +        |          | + |
 |  LinkedList.Iterator                                        |          | +         | частично |          |   |
 |  LinkedList.Spliterator                                     |          | +         | частично |          |   |
 |  LinkedList.SubList                                         |          | +         |          |          |   |
