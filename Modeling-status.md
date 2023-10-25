@@ -23,24 +23,24 @@
 |  ArrayList.SubList                                          |          |           | +        |          | + |
 |  ArrayList.SubList.ListIterator                             |          |           | +        |          | + |
 |  ArrayList.SubList.Spliterator                              |          |           | +        |          | + |
-| [HashMap](#ju-HM)<a id="ju-HM"></a>                         |          | коррекция | +        |          |   |
-|  HashMap.Entry                                              |          | коррекция | +        |          |   |
-|  HashMap.EntryIterator                                      |          | коррекция | +        |          |   |
-|  HashMap.EntrySet                                           |          | коррекция | +        |          |   |
+| [HashMap](#ju-HM)<a id="ju-HM"></a>                         |          |           | т. корр. |          |   |
+|  HashMap.Entry                                              |          |           | т. корр. |          |   |
+|  HashMap.EntryIterator                                      |          |           | т. корр. |          |   |
+|  HashMap.EntrySet                                           |          |           | т. корр. |          |   |
 |  HashMap.EntrySpliterator                                   |          |           |          |          |   |
-|  HashMap.KeyIterator                                        |          | коррекция | +        |          |   |
+|  HashMap.KeyIterator                                        |          |           | т. корр. |          |   |
 |  HashMap.KeySet                                             |          |           |          |          |   |
 |  HashMap.KeySpliterator                                     |          |           |          |          |   |
-|  HashMap.ValueIterator                                      |          | коррекция | +        |          |   |
-|  HashMap.Values                                             |          | коррекция | +        |          |   |
+|  HashMap.ValueIterator                                      |          |           | т. корр. |          |   |
+|  HashMap.Values                                             |          |           | т. корр. |          |   |
 |  HashMap.ValueSpliterator                                   |          |           |          |          |   |
-|  HashMap.ValueSpliterator                                   |          | коррекция | +        |          |   |
-| [HashSet](#ju-HS)<a id="ju-HS"></a>                         |          |           | +        | частично | + |
-|  HashSet.Iterator                                           |          |           | +        |          | + |
-|  HashSet.Spliterator                                        |          |           | +        |          | + | 
-| [LinkedHashSet](#ju-LHS)<a id="ju-LHS"></a>                 |          | ревью     | +        |          |   |
-|  LinkedHashSet.Iterator                                     |          | ревью     | +        |          |   |
-|  LinkedHashSet.Spliterator                                  |          | ревью     | +        |          |   |
+|  HashMap.ValueSpliterator                                   |          |           | т. корр. |          |   |
+| [HashSet](#ju-HS)<a id="ju-HS"></a>                         |          |           | т. корр. | частично | + |
+|  HashSet.Iterator                                           |          |           | т. корр. |          | + |
+|  HashSet.Spliterator                                        |          |           | т. корр. |          | + | 
+| [LinkedHashSet](#ju-LHS)<a id="ju-LHS"></a>                 |          |           | т. корр. |          |   |
+|  LinkedHashSet.Iterator                                     |          |           | т. корр. |          |   |
+|  LinkedHashSet.Spliterator                                  |          |           | +        |          |   |
 | [LinkedList](#ju-LL)<a id="ju-LL"></a>                      |          |           | +        |          | + |
 |  LinkedList.Iterator                                        |          | +         | частично |          |   |
 |  LinkedList.Spliterator                                     |          | +         | частично |          |   |
@@ -60,22 +60,22 @@
 | ------ | -------- | -------- | ----------- | ----- | ------ |
 | [DoubleStream](#jus-DS)<a id="jus-DS"></a>                  |          | тесты     | +        |          |   |
 |  DoubleStream.Iterator                                      |          | тесты     | +        |          |   |
-|  DoubleStream.Spliterator                                   |          |           |          |          |   |
+|  DoubleStream.Spliterator                                   |          | ревью     | +        |          |   |
 | [IntStream](#jus-IS)<a id="jus-IS"></a>                     |          | тесты     | +        |          |   |
 |  IntStream.Iterator                                         |          | тесты     | +        |          |   |
-|  IntStream.Spliterator                                      |          |           |          |          |   |
+|  IntStream.Spliterator                                      |          | ревью     | +        |          |   |
 | [LongStream](#jus-LS)<a id="jus-LS"></a>                    |          | тесты     | +        |          |   |
 |  LongStream.Iterator                                        |          | тесты     | +        |          |   |
-|  LongStream.Spliterator                                     |          |           |          |          |   |
+|  LongStream.Spliterator                                     |          | ревью     | +        |          |   |
 | [Stream](#jus-S)<a id="jus-S"></a>                          |          | тесты     | +        |          |   |
 |  Stream.Iterator                                            |          | тесты     | +        |          |   |
-|  Stream.Spliterator                                         |          |           |          |          |   |
+|  Stream.Spliterator                                         |          | ревью     | +        |          |   |
 
 ### Пакет java.util.zip.*
 
 | Класс  | Запрошен | В работе | Реализовано | Тесты | Отдано |
 | ------ | -------- | -------- | ----------- | ----- | ------ |
-| [CRC32](#juz-CRC32)<a id="juz-CRC32"></a>                   |          |           | +        | ревью    |   |
+| [CRC32](#juz-CRC32)<a id="juz-CRC32"></a>                   |          |           | +        | +        | + |
 
 ### Пакет java.security.*
 
