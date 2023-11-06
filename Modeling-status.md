@@ -1,5 +1,6 @@
 ##  Статус аппроксимации классов стандартной библиотеки
 
+
 ### Пакет java.lang.*
 
 | Класс  | Запрошен | В работе | Реализовано | Тесты | Отдано |
@@ -10,8 +11,9 @@
 | [SecurityManager  ](#jl-SM)<a   id="jl-SM"></a>             |          | +         | частично |          | + |
 | [StringBuffer     ](#jl-SB)<a   id="jl-SB"></a>             |          | коррекция | +        | +        | + |
 | [StringBuilder    ](#jl-SB1)<a  id="jl-SB1"></a>            |          |           | +        |          | + |
-| [System           ](#jl-S)<a    id="jl-S"></a>              | частично | +         |          |          |   |
+| [System           ](#jl-S)<a    id="jl-S"></a>              | частично | коррекция | частично | частично | + |
 | [Throwable        ](#jl-T)<a    id="jl-T"></a>              |          |           | частично |          | + |
+
 
 ### Пакет java.util.*
 
@@ -40,7 +42,7 @@
 |  HashSet.Spliterator                                        |          |           | т. корр. |          | + | 
 | [LinkedHashSet](#ju-LHS)<a id="ju-LHS"></a>                 |          |           | т. корр. |          |   |
 |  LinkedHashSet.Iterator                                     |          |           | т. корр. |          |   |
-|  LinkedHashSet.Spliterator                                  |          |           | +        |          |   |
+|  LinkedHashSet.Spliterator                                  |          |           | т. корр. |          |   |
 | [LinkedList](#ju-LL)<a id="ju-LL"></a>                      |          | коррекция | +        |          | + |
 |  LinkedList.Iterator                                        |          | +         | частично |          |   |
 |  LinkedList.Spliterator                                     |          | +         | частично |          |   |
@@ -54,22 +56,34 @@
 | [OptionalLong](#ju-OL)<a id="ju-OL"></a>                    |          |           | +        |          | + |
 | [Random](#ju-R)<a id="ju-R"></a>                            |          |           | +        |          | + |
 
+
+### Пакет java.util.concurrent.atomic.*
+
+| Класс  | Запрошен | В работе | Реализовано | Тесты | Отдано |
+| ------ | -------- | -------- | ----------- | ----- | ------ |
+| [AtomicBoolean](#juca-AB)<a id="#juca-AB"></a>              |          | +         | +        |          |   |
+| [AtomicInteger](#juca-AI)<a id="#juca-AI"></a>              |          | +         | +        |          |   |
+| [AtomicLong](#juca-AL)<a id="#juca-AL"></a>                 |          | +         | +        |          |   |
+| [AtomicReference](#juca-AR)<a id="#juca-AR"></a>            |          | +         | +        |          |   |
+
+
 ### Пакет java.util.stream.*
 
 | Класс  | Запрошен | В работе | Реализовано | Тесты | Отдано |
 | ------ | -------- | -------- | ----------- | ----- | ------ |
 | [DoubleStream](#jus-DS)<a id="jus-DS"></a>                  |          | тесты     | +        |          |   |
 |  DoubleStream.Iterator                                      |          | тесты     | +        |          |   |
-|  DoubleStream.Spliterator                                   |          | ревью     | +        |          |   |
+|  DoubleStream.Spliterator                                   |          |           | +        |          |   |
 | [IntStream](#jus-IS)<a id="jus-IS"></a>                     |          | тесты     | +        |          |   |
 |  IntStream.Iterator                                         |          | тесты     | +        |          |   |
-|  IntStream.Spliterator                                      |          | ревью     | +        |          |   |
+|  IntStream.Spliterator                                      |          |           | +        |          |   |
 | [LongStream](#jus-LS)<a id="jus-LS"></a>                    |          | тесты     | +        |          |   |
 |  LongStream.Iterator                                        |          | тесты     | +        |          |   |
-|  LongStream.Spliterator                                     |          | ревью     | +        |          |   |
+|  LongStream.Spliterator                                     |          |           | +        |          |   |
 | [Stream](#jus-S)<a id="jus-S"></a>                          |          | тесты     | +        |          |   |
 |  Stream.Iterator                                            |          | тесты     | +        |          |   |
-|  Stream.Spliterator                                         |          | ревью     | +        |          |   |
+|  Stream.Spliterator                                         |          |           | +        |          |   |
+
 
 ### Пакет java.util.zip.*
 
@@ -77,9 +91,10 @@
 | ------ | -------- | -------- | ----------- | ----- | ------ |
 | [CRC32](#juz-CRC32)<a id="juz-CRC32"></a>                   |          |           | +        | +        | + |
 
+
 ### Пакет java.security.*
 
 | Класс  | Запрошен | В работе | Реализовано | Тесты | Отдано |
 | ------ | -------- | -------- | ----------- | ----- | ------ |
-| [SecureRandom](#js-SR)<a id="js-SR"></a>                    | частично | +         |          |          |   |
+| [SecureRandom](#js-SR)<a id="js-SR"></a>                    | +        | +         |          |          |   |
 
