@@ -6,25 +6,34 @@
 | Класс  | Запрошен | В работе | Реализовано | Тесты | Отдано |
 | ------ | -------- | -------- | ----------- | ----- | ------ |
 | [AutoCloseable    ](#jl-AC)<a   id="jl-AC"></a>             |          |           | частично |          | + |
-| [Integer          ](#jl-I)<a    id="jl-I"></a>              | частично |           | частично |          | + |
+| [Double           ](#jl-D)<a    id="jl-D"></a>              |          | +         |          |          |   |
+| [Float            ](#jl-F)<a    id="jl-F"></a>              |          | ревью     | +        | частично | + |
+| [Integer          ](#jl-I)<a    id="jl-I"></a>              | частично | ревью     | +        | частично | + |
 | [Object           ](#jl-O)<a    id="jl-O"></a>              |          |           | частично |          | + |
-| [SecurityManager  ](#jl-SM)<a   id="jl-SM"></a>             |          | +         | частично |          | + |
+| [SecurityManager  ](#jl-SM)<a   id="jl-SM"></a>             |          | ревью     | частично |          | + |
 | [StringBuffer     ](#jl-SB)<a   id="jl-SB"></a>             |          | коррекция | +        | +        | + |
-| [StringBuilder    ](#jl-SB1)<a  id="jl-SB1"></a>            |          |           | +        |          | + |
-| [System           ](#jl-S)<a    id="jl-S"></a>              | частично | коррекция | частично | частично | + |
+| [StringBuilder    ](#jl-SB1)<a  id="jl-SB1"></a>            |          |           | т. корр. |          | + |
+| [System           ](#jl-S)<a    id="jl-S"></a>              | частично | ревью     | частично | частично | + |
 | [Throwable        ](#jl-T)<a    id="jl-T"></a>              |          |           | частично |          | + |
+
+
+### Пакет java.security.*
+
+| Класс  | Запрошен | В работе | Реализовано | Тесты | Отдано |
+| ------ | -------- | -------- | ----------- | ----- | ------ |
+| [SecureRandom](#js-SR)<a id="js-SR"></a>                    | +        | +         |          |          |   |
 
 
 ### Пакет java.util.*
 
 | Класс  | Запрошен | В работе | Реализовано | Тесты | Отдано |
 | ------ | -------- | -------- | ----------- | ----- | ------ |
-| [ArrayList](#ju-AL)<a id="ju-AL"></a>                       |          | коррекция | +        | частично | + |
+| [ArrayList](#ju-AL)<a id="ju-AL"></a>                       |          | ревью     | +        | частично | + |
 |  ArrayList.ListIterator                                     |          |           | +        |          | + |
-|  ArrayList.Spliterator                                      |          |           | +        | +        | + |
-|  ArrayList.SubList                                          |          |           | +        |          | + |
-|  ArrayList.SubList.ListIterator                             |          |           | +        |          | + |
-|  ArrayList.SubList.Spliterator                              |          |           | +        |          | + |
+|  ArrayList.Spliterator                                      |          | ревью     | т. корр. | +        | + |
+|  ArrayList.SubList                                          |          | ревью     | т. корр. |          | + |
+|  ArrayList.SubList.ListIterator                             |          | ревью     | т. корр. |          | + |
+|  ArrayList.SubList.Spliterator                              |          | ревью     | т. корр. |          | + |
 | [HashMap](#ju-HM)<a id="ju-HM"></a>                         |          |           | т. корр. |          |   |
 |  HashMap.Entry                                              |          |           | т. корр. |          |   |
 |  HashMap.EntryIterator                                      |          |           | т. корр. |          |   |
@@ -37,13 +46,13 @@
 |  HashMap.Values                                             |          |           | т. корр. |          |   |
 |  HashMap.ValueSpliterator                                   |          |           |          |          |   |
 |  HashMap.ValueSpliterator                                   |          |           | т. корр. |          |   |
-| [HashSet](#ju-HS)<a id="ju-HS"></a>                         |          |           | т. корр. | частично | + |
+| [HashSet](#ju-HS)<a id="ju-HS"></a>                         |          | +         | т. корр. | частично | + |
 |  HashSet.Iterator                                           |          |           | т. корр. |          | + |
 |  HashSet.Spliterator                                        |          |           | т. корр. |          | + | 
-| [LinkedHashSet](#ju-LHS)<a id="ju-LHS"></a>                 |          |           | т. корр. |          |   |
-|  LinkedHashSet.Iterator                                     |          |           | т. корр. |          |   |
-|  LinkedHashSet.Spliterator                                  |          |           | т. корр. |          |   |
-| [LinkedList](#ju-LL)<a id="ju-LL"></a>                      |          | коррекция | +        |          | + |
+| [LinkedHashSet](#ju-LHS)<a id="ju-LHS"></a>                 |          | +         | т. корр. |          | + |
+|  LinkedHashSet.Iterator                                     |          |           | т. корр. |          | + |
+|  LinkedHashSet.Spliterator                                  |          |           | т. корр. |          | + |
+| [LinkedList](#ju-LL)<a id="ju-LL"></a>                      |          | ревью     | +        |          | + |
 |  LinkedList.Iterator                                        |          | +         | частично |          |   |
 |  LinkedList.Spliterator                                     |          | +         | частично |          |   |
 |  LinkedList.SubList                                         |          | +         |          |          |   |
@@ -61,40 +70,33 @@
 
 | Класс  | Запрошен | В работе | Реализовано | Тесты | Отдано |
 | ------ | -------- | -------- | ----------- | ----- | ------ |
-| [AtomicBoolean](#juca-AB)<a id="#juca-AB"></a>              |          | +         | +        |          |   |
-| [AtomicInteger](#juca-AI)<a id="#juca-AI"></a>              |          | +         | +        |          |   |
-| [AtomicLong](#juca-AL)<a id="#juca-AL"></a>                 |          | +         | +        |          |   |
-| [AtomicReference](#juca-AR)<a id="#juca-AR"></a>            |          | +         | +        |          |   |
+| [AtomicBoolean](#juca-AB)<a id="#juca-AB"></a>              |          | ревью     | +        |          | + |
+| [AtomicInteger](#juca-AI)<a id="#juca-AI"></a>              |          | ревью     | +        |          | + |
+| [AtomicLong](#juca-AL)<a id="#juca-AL"></a>                 |          | ревью     | +        |          | + |
+| [AtomicReference](#juca-AR)<a id="#juca-AR"></a>            |          | ревью     | +        |          | + |
 
 
 ### Пакет java.util.stream.*
 
 | Класс  | Запрошен | В работе | Реализовано | Тесты | Отдано |
 | ------ | -------- | -------- | ----------- | ----- | ------ |
-| [DoubleStream](#jus-DS)<a id="jus-DS"></a>                  |          | тесты     | +        |          |   |
-|  DoubleStream.Iterator                                      |          | тесты     | +        |          |   |
-|  DoubleStream.Spliterator                                   |          |           | +        |          |   |
-| [IntStream](#jus-IS)<a id="jus-IS"></a>                     |          | тесты     | +        |          |   |
-|  IntStream.Iterator                                         |          | тесты     | +        |          |   |
-|  IntStream.Spliterator                                      |          |           | +        |          |   |
-| [LongStream](#jus-LS)<a id="jus-LS"></a>                    |          | тесты     | +        |          |   |
-|  LongStream.Iterator                                        |          | тесты     | +        |          |   |
-|  LongStream.Spliterator                                     |          |           | +        |          |   |
-| [Stream](#jus-S)<a id="jus-S"></a>                          |          | тесты     | +        |          |   |
-|  Stream.Iterator                                            |          | тесты     | +        |          |   |
-|  Stream.Spliterator                                         |          |           | +        |          |   |
+| [DoubleStream](#jus-DS)<a id="jus-DS"></a>                  |          | тесты     | +        |          | + |
+|  DoubleStream.Iterator                                      |          | тесты     | +        |          | + |
+|  DoubleStream.Spliterator                                   |          |           | +        |          | + |
+| [IntStream](#jus-IS)<a id="jus-IS"></a>                     |          | тесты     | +        |          | + |
+|  IntStream.Iterator                                         |          | тесты     | +        |          | + |
+|  IntStream.Spliterator                                      |          |           | +        |          | + |
+| [LongStream](#jus-LS)<a id="jus-LS"></a>                    |          | тесты     | +        |          | + |
+|  LongStream.Iterator                                        |          | тесты     | +        |          | + |
+|  LongStream.Spliterator                                     |          |           | +        |          | + |
+| [Stream](#jus-S)<a id="jus-S"></a>                          |          | тесты     | +        |          | + |
+|  Stream.Iterator                                            |          | тесты     | +        |          | + |
+|  Stream.Spliterator                                         |          |           | +        |          | + |
 
 
 ### Пакет java.util.zip.*
 
 | Класс  | Запрошен | В работе | Реализовано | Тесты | Отдано |
 | ------ | -------- | -------- | ----------- | ----- | ------ |
-| [CRC32](#juz-CRC32)<a id="juz-CRC32"></a>                   |          |           | +        | +        | + |
-
-
-### Пакет java.security.*
-
-| Класс  | Запрошен | В работе | Реализовано | Тесты | Отдано |
-| ------ | -------- | -------- | ----------- | ----- | ------ |
-| [SecureRandom](#js-SR)<a id="js-SR"></a>                    | +        | +         |          |          |   |
+| [CRC32](#juz-CRC32)<a id="juz-CRC32"></a>                   |          |           | т. корр. | +        | + |
 
