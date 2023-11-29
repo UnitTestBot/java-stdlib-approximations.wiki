@@ -17,11 +17,18 @@
 | [Throwable        ](#jl-T)<a    id="jl-T"></a>              |          |           | частично |          | + |
 
 
+### Пакет java.nio.*
+
+| Класс  | Запрошен | В работе | Реализовано | Тесты | Отдано |
+| ------ | -------- | -------- | ----------- | ----- | ------ |
+| [DirectByteBuffer](#jni-DBB)<a id="jni-DBB"></a>            |          | +         |          |          |   |
+
+
 ### Пакет java.security.*
 
 | Класс  | Запрошен | В работе | Реализовано | Тесты | Отдано |
 | ------ | -------- | -------- | ----------- | ----- | ------ |
-| [SecureRandom](#js-SR)<a id="js-SR"></a>                    | +        | +         |          |          |   |
+| [SecureRandom](#js-SR)<a id="js-SR"></a>                    | +        |           | +        |          | + |
 
 
 ### Пакет java.util.*
@@ -34,18 +41,18 @@
 |  ArrayList.SubList                                          |          | ревью     | т. корр. |          | + |
 |  ArrayList.SubList.ListIterator                             |          | ревью     | т. корр. |          | + |
 |  ArrayList.SubList.Spliterator                              |          | ревью     | т. корр. |          | + |
-| [HashMap](#ju-HM)<a id="ju-HM"></a>                         |          |           | т. корр. |          |   |
-|  HashMap.Entry                                              |          |           | т. корр. |          |   |
-|  HashMap.EntryIterator                                      |          |           | т. корр. |          |   |
-|  HashMap.EntrySet                                           |          |           | т. корр. |          |   |
+| [HashMap](#ju-HM)<a id="ju-HM"></a>                         |          | коррекция | т. корр. |          |   |
+|  HashMap.Entry                                              |          | коррекция | т. корр. |          |   |
+|  HashMap.EntryIterator                                      |          | коррекция | т. корр. |          |   |
+|  HashMap.EntrySet                                           |          | коррекция | т. корр. |          |   |
 |  HashMap.EntrySpliterator                                   |          |           |          |          |   |
-|  HashMap.KeyIterator                                        |          |           | т. корр. |          |   |
+|  HashMap.KeyIterator                                        |          | коррекция | т. корр. |          |   |
 |  HashMap.KeySet                                             |          |           |          |          |   |
 |  HashMap.KeySpliterator                                     |          |           |          |          |   |
-|  HashMap.ValueIterator                                      |          |           | т. корр. |          |   |
-|  HashMap.Values                                             |          |           | т. корр. |          |   |
+|  HashMap.ValueIterator                                      |          | коррекция | т. корр. |          |   |
+|  HashMap.Values                                             |          | коррекция | т. корр. |          |   |
 |  HashMap.ValueSpliterator                                   |          |           |          |          |   |
-|  HashMap.ValueSpliterator                                   |          |           | т. корр. |          |   |
+|  HashMap.ValueSpliterator                                   |          | коррекция | т. корр. |          |   |
 | [HashSet](#ju-HS)<a id="ju-HS"></a>                         |          | +         | т. корр. | частично | + |
 |  HashSet.Iterator                                           |          |           | т. корр. |          | + |
 |  HashSet.Spliterator                                        |          |           | т. корр. |          | + | 
