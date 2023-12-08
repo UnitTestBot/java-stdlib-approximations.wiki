@@ -11,7 +11,7 @@
 | [Integer          ](#jl-I)<a    id="jl-I"></a>              | частично | ревью     | частично | частично | + |
 | [Object           ](#jl-O)<a    id="jl-O"></a>              |          |           | частично |          | + |
 | [SecurityManager  ](#jl-SM)<a   id="jl-SM"></a>             |          | ревью     | частично |          | + |
-| [StringBuffer     ](#jl-SB)<a   id="jl-SB"></a>             |          | коррекция | +        | +        | + |
+| [StringBuffer     ](#jl-SB)<a   id="jl-SB"></a>             |          |           | +        | +        | + |
 | [StringBuilder    ](#jl-SB1)<a  id="jl-SB1"></a>            |          |           | т. корр. |          | + |
 | [System           ](#jl-S)<a    id="jl-S"></a>              | частично | ревью     | частично | частично | + |
 | [Throwable        ](#jl-T)<a    id="jl-T"></a>              |          |           | частично |          | + |
@@ -21,14 +21,16 @@
 
 | Класс  | Запрошен | В работе | Реализовано | Тесты | Отдано |
 | ------ | -------- | -------- | ----------- | ----- | ------ |
-| [DirectByteBuffer](#jni-DBB)<a id="jni-DBB"></a>            |          | +         |          |          |   |
+| [ByteBuffer](#jni-BB)<a id="jni-DBB"></a>                   | +        |           |          |          |   |
+| [DirectByteBuffer](#jni-DBB)<a id="jni-DBB"></a>            |          | +         | частично |          |   |
+| [HeapByteBuffer](#jni-HBB)<a id="jni-HBB"></a>              |          |           |          |          |   |
 
 
 ### Пакет java.security.*
 
 | Класс  | Запрошен | В работе | Реализовано | Тесты | Отдано |
 | ------ | -------- | -------- | ----------- | ----- | ------ |
-| [SecureRandom](#js-SR)<a id="js-SR"></a>                    | +        |           | +        |          | + |
+| [SecureRandom](#js-SR)<a id="js-SR"></a>                    | +        |           | т. корр. |          | + |
 
 
 ### Пакет java.util.*
@@ -45,32 +47,37 @@
 |  HashMap.Entry                                              |          | коррекция | т. корр. |          |   |
 |  HashMap.EntryIterator                                      |          | коррекция | т. корр. |          |   |
 |  HashMap.EntrySet                                           |          | коррекция | т. корр. |          |   |
-|  HashMap.EntrySpliterator                                   |          |           |          |          |   |
+|  HashMap.EntrySpliterator                                   |          | +         |          |          |   |
 |  HashMap.KeyIterator                                        |          | коррекция | т. корр. |          |   |
-|  HashMap.KeySet                                             |          |           |          |          |   |
-|  HashMap.KeySpliterator                                     |          |           |          |          |   |
+|  HashMap.KeySet                                             |          | +         |          |          |   |
+|  HashMap.KeySpliterator                                     |          | +         |          |          |   |
 |  HashMap.ValueIterator                                      |          | коррекция | т. корр. |          |   |
 |  HashMap.Values                                             |          | коррекция | т. корр. |          |   |
-|  HashMap.ValueSpliterator                                   |          |           |          |          |   |
+|  HashMap.ValueSpliterator                                   |          | +         |          |          |   |
 |  HashMap.ValueSpliterator                                   |          | коррекция | т. корр. |          |   |
-| [HashSet](#ju-HS)<a id="ju-HS"></a>                         |          | +         | т. корр. | частично | + |
-|  HashSet.Iterator                                           |          |           | т. корр. |          | + |
-|  HashSet.Spliterator                                        |          |           | т. корр. |          | + | 
+| [HashSet](#ju-HS)<a id="ju-HS"></a>                         |          | ревью     | +        | частично | + |
+|  HashSet.Iterator                                           |          | ревью     | +        |          | + |
+|  HashSet.Spliterator                                        |          | ревью     | +        |          | + | 
 | [LinkedHashSet](#ju-LHS)<a id="ju-LHS"></a>                 |          | +         | т. корр. |          | + |
 |  LinkedHashSet.Iterator                                     |          |           | т. корр. |          | + |
 |  LinkedHashSet.Spliterator                                  |          |           | т. корр. |          | + |
 | [LinkedList](#ju-LL)<a id="ju-LL"></a>                      |          | ревью     | +        |          | + |
-|  LinkedList.Iterator                                        |          | +         | частично |          |   |
-|  LinkedList.Spliterator                                     |          | +         | частично |          |   |
-|  LinkedList.SubList                                         |          | +         |          |          |   |
-|  LinkedList.SubList.Iterator                                |          | +         |          |          |   |
-|  LinkedList.SubList.Spliterator                             |          | +         |          |          |   |
+|  LinkedList.Iterator                                        |          | +         | +        |          | + |
+|  LinkedList.Spliterator                                     |          | +         | +        |          | + |
+|  LinkedList.SubList                                         |          | +         | +        |          | + |
+|  LinkedList.SubList.Iterator                                |          | +         | +        |          | + |
+|  LinkedList.SubList.Spliterator                             |          | +         | +        |          | + |
 | [List](#ju-L)<a id="ju-L"></a>                              |          |           | +        |          | + |
 | [Optional](#ju-O)<a id="ju-O"></a>                          |          |           | +        |          | + |
 | [OptionalDouble](#ju-OD)<a id="ju-OD"></a>                  |          |           | +        | частично | + |
 | [OptionalInt](#ju-OI)<a id="ju-OI"></a>                     |          |           | +        |          | + |
 | [OptionalLong](#ju-OL)<a id="ju-OL"></a>                    |          |           | +        |          | + |
 | [Random](#ju-R)<a id="ju-R"></a>                            |          |           | +        |          | + |
+| [Spliterators](#ju-S)<a id="ju-S"></a>                      |          |           |          |          |   |
+|  Spliterators.ArraySpliterator                              |          | ?         |          |          |   |
+|  Spliterators.DoubleArraySpliterator                        |          | ревью     | +        |          | + |
+|  Spliterators.IntArraySpliterator                           |          | ревью     | +        |          | + |
+|  Spliterators.LongArraySpliterator                          |          | ревью     | +        |          | + |
 
 
 ### Пакет java.util.concurrent.atomic.*
@@ -105,5 +112,5 @@
 
 | Класс  | Запрошен | В работе | Реализовано | Тесты | Отдано |
 | ------ | -------- | -------- | ----------- | ----- | ------ |
-| [CRC32](#juz-CRC32)<a id="juz-CRC32"></a>                   |          |           | т. корр. | +        | + |
+| [CRC32](#juz-CRC32)<a id="juz-CRC32"></a>                   |          |           | +        | +        | + |
 
